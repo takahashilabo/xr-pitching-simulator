@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/build/
+
+# Build artifacts - regenerate via:
+#   Godot --headless --path . --export-debug "Meta Quest 3" android/XRPitchingSimulator.apk
+*.apk
+*.aab
+
+# macOS
+.DS_Store
+
+# Local Claude Code session state (not part of the project)
+.claude/
